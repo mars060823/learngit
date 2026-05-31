@@ -4,3 +4,4 @@ fuck Git
 dawm
 666
 Creating a new branch is quick and simple.
+no thing to say
