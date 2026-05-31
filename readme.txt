@@ -3,3 +3,4 @@ Git is free software.
 fuck Git
 dawm
 666
+Creating a new branch is quick.
